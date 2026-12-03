@@ -4,6 +4,9 @@
   <title>MabiLog</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MabiLog: search and browse Mabinogi player data.">
+  <meta property="og:title" content="MabiLog">
+  <meta property="og:description" content="Search and browse Mabinogi player data.">
   <!-- Start downloading player data right away, in parallel with the app code -->
   <link rel="preload" href="https://raw.githubusercontent.com/ktthai/ktthai.github.io/main/players.json" as="fetch" crossorigin="anonymous">
   <link rel="preload" href="https://raw.githubusercontent.com/ktthai/ktthai.github.io/main/name_changes.json" as="fetch" crossorigin="anonymous">
@@ -21,7 +24,11 @@
   </script>
 </head>
 <body>
-  <div id="app"></div>
+  <!-- Shown until the app loads (and to crawlers); Vue replaces it on mount -->
+  <div id="app" style="min-height:100vh;margin:-8px;padding:24px;background:#0f1218;color:#e3e7ef;font-family:Inter,sans-serif">
+    <h1 style="margin-top:0">MabiLog</h1>
+    <p>Search and browse Mabinogi player data.</p>
+  </div>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
