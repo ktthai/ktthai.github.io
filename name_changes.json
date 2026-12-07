@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796446086,
+  "lastUpdated": 1796614203,
   "changes": {
     "153E63": [
       "Evestria",
@@ -1748,7 +1748,8 @@
       "Okichi",
       "Yolky",
       "Oliver",
-      "Genesis"
+      "Genesis",
+      "Goth"
     ],
     "45DD62": [
       "Natsukashisa",
@@ -2628,6 +2629,26 @@
     "30D05A": [
       "Alyssia",
       "Mochabi"
+    ],
+    "699140": [
+      "pupperpage",
+      "curryflurry"
+    ],
+    "669896": [
+      "Aerozephyr+Alexina",
+      "Aerozephyrus"
+    ],
+    "9C975A": [
+      "Leifuho",
+      "Ultime"
+    ],
+    "B068AF": [
+      "Vivelie",
+      "Kyou"
+    ],
+    "1EE0A3": [
+      "Ketalla",
+      "Ketarina"
     ]
   }
 }
