@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797675456,
+  "lastUpdated": 1797823815,
   "changes": {
     "153E63": [
       "Evestria",
@@ -1464,7 +1464,8 @@
     ],
     "50127C": [
       "Kokago",
-      "Erykai"
+      "Erykai",
+      "Ororahanabi"
     ],
     "162CAF": [
       "Extra2+Mari",
@@ -2758,6 +2759,10 @@
     "5C3373": [
       "Lunarsoulz",
       "Lunaseshina"
+    ],
+    "6CDD5B": [
+      "Ixtap",
+      "Mephira"
     ]
   }
 }
